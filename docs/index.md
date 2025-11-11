@@ -10,7 +10,7 @@ Para ejecutarlo tenemos que situarnos dentro de la carpeta del proyecto y ejecut
 cd CalculadoraPython
 python3 src/Calculadora.py
 ```
-Si se nos muestra un error `ModuleNotFoundError: No module named 'tkinter'`, tenemos que instalar el paquete `python-tk`
+Si se nos muestra un error `ModuleNotFoundError: No module named 'tkinter'`, tenemos que instalar el paquete `python-tk`.
 
 ```bash
 # Para Python 3
